@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# 비밀 정보 (API 키는 환경 변수로만)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# OS / 편집기
+.DS_Store
+.vscode/
+.idea/
+
+# 안전장치: 코드 외 자료는 저장소에 넣지 않는다
+*.mp4
+*.mov
+*.pdf
+notes/
