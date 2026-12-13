@@ -76,5 +76,18 @@
     "license": "Google 서비스 약관(GOOGLE TERMS OF SERVICE, 2026-07-30 시행, https://policies.google.com/terms) 및 생성형 AI 금지 사용 정책(2024-12-17 수정, https://policies.google.com/terms/generative-ai/use-policy). 약관상 Google은 생성물의 소유권을 주장하지 않음. 한국 무료 계정은 표시 워터마크 자동 적용, SynthID 포함 (https://support.google.com/gemini/answer/17405358). 확인일 2026-12-13",
     "prompt_text": "장면: '수정 공방'을(를) 그린 게임 출시 페이지용 장면 카드 일러스트, 정사각형 구도.\n주제: 가운데에 diamond 모양의 상징을 크게 둔다.\n필수 요소: 작업대, 파란 수정. 두 요소를 상징과 겹치지 않게 또렷한 윤곽선으로 강조해 한눈에 보이게 그린다.\n색: 배경은 #C7B3F5에서 #2A1B57로 이어지고, 명암 대비를 높여 요소가 배경에서 분리되게 한다.\n조명: 왼쪽 위에서 들어오는 부드럽고 따뜻한 키라이트, 오른쪽 아래로 갈수록 어두워진다.\n재질: 무광 종이에 인쇄한 듯한 잔 질감을 화면 전체에 고르게 입힌다.\n제약: 사람 얼굴, 워터마크 없음. 워터마크와 로고 없음.",
     "generated_at_note": "파일 저장 시각"
+  },
+  {
+    "asset_id": "scene_03__prompt_v3__service_r2",
+    "scene_id": "scene_03",
+    "prompt_version": "v3",
+    "filename": "fixtures/service_candidates/scene_03__prompt_v3__service_r2.png",
+    "model": "Gemini 앱 · 4 Hydrogen 모드 (이미지 생성 기능: Nano Banana 3, 도움말 기능표 기준)",
+    "seed_or_request_id": "없음",
+    "generated_at": "2026-12-13T23:29:00+09:00",
+    "source": "Gemini 웹 화면",
+    "license": "Google 서비스 약관(GOOGLE TERMS OF SERVICE, 2026-07-30 시행, https://policies.google.com/terms) 및 생성형 AI 금지 사용 정책(2024-12-17 수정, https://policies.google.com/terms/generative-ai/use-policy). 약관상 Google은 생성물의 소유권을 주장하지 않음. 한국 무료 계정은 표시 워터마크 자동 적용, SynthID 포함 (https://support.google.com/gemini/answer/17405358). 확인일 2026-12-13",
+    "prompt_text": "장면: '수정 공방'을(를) 그린 게임 출시 페이지용 장면 카드 일러스트, 정사각형(1:1) 구도. 장식 테두리나 액자 없이 장면이 화면 끝까지 꽉 차게 그린다.\n주제: 가운데에 마름모 모양의 상징을 크게 둔다.\n필수 요소: 작업대, 파란 수정. 두 요소를 상징과 겹치지 않게 또렷한 윤곽선으로 강조해 한눈에 보이게 그린다.\n색: 배경은 #C7B3F5(연보라)에서 #2A1B57(진보라)로 이어지고, 명암 대비를 높여 요소가 배경에서 분리되게 한다.\n조명: 왼쪽 위에서 들어오는 부드럽고 따뜻한 키라이트, 오른쪽 아래로 갈수록 어두워진다.\n재질: 거친 무광 수채화지에 인쇄한 것처럼 잔 종이 결과 섬유 무늬가 화면 전체(네 귀퉁이 포함)에 또렷이 보이게 한다. 매끈한 디지털 광택 표현은 쓰지 않는다.\n제약: 사람 얼굴 없음. 화면 어디에도(네 귀퉁이 포함) 워터마크, 로고, 서명, 반짝이 아이콘을 넣지 않는다.",
+    "generated_at_note": "파일 저장 시각. scene_03__prompt_v3__service의 문구를 고쳐 같은 서비스로 다시 생성"
   }
 ]
