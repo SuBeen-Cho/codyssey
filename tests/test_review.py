@@ -134,3 +134,55 @@ def test_human_found_forbidden_rejects(ws, rev):
     row = next(c for c in summary["candidates"] if c["asset_id"] == "scene_01__prompt_v3")
     assert row["decision"] != "select"
     assert "사람 얼굴" in row["forbidden_found"]
+
+
+SUMMARY = os.path.join("reports", "review_summary.json")
+
+
+def _set_human(asset_id, scores):
+    recs = load(RECORDS)
+    for r in recs:
+        if r["asset_id"] == asset_id:
+            r["human_style_scores"] = scores
+    save(RECORDS, recs)
+
+
+def _row(asset_id):
+    return next(r for r in load(SUMMARY)["candidates"] if r["asset_id"] == asset_id)
+
+
+def test_human_review_flag_on_big_item_gap_keeps_decision(ws, rev):
+    """재질 코드 2, 사람 0 이면 표시가 붙지만 선택 결과는 그대로다."""
+    rev.main(["--style-min", "6"])
+    before = {r["asset_id"]: r["decision"] for r in load(SUMMARY)["candidates"]}
+    code = records_by_id()["scene_01__prompt_v3"]["style_scores"]
+    assert code["texture"] == 2
+    _set_human("scene_01__prompt_v3", dict(code, texture=0))
+    rev.main(["--style-min", "6"])
+    row = _row("scene_01__prompt_v3")
+    assert row["human_review_flag"] is True
+    assert row["score_gap"]["texture"] == 2 and row["score_gap"]["total"] == 2
+    assert {r["asset_id"]: r["decision"] for r in load(SUMMARY)["candidates"]} == before
+    assert load(SUMMARY)["human_review_rule"] == {"item_gap": 2, "total_gap": 3}
+
+
+def test_human_review_flag_off_for_small_gaps(ws, rev):
+    """항목 차이가 모두 1 이하이고 합계 차이가 2 이면 표시하지 않는다."""
+    code = records_by_id()["scene_01__prompt_v3"]["style_scores"]
+    human = dict(code)
+    human["palette"] = code["palette"] - 1
+    human["texture"] = code["texture"] - 1
+    _set_human("scene_01__prompt_v3", human)
+    rev.main(["--style-min", "6"])
+    row = _row("scene_01__prompt_v3")
+    assert row["score_gap"]["total"] == 2
+    assert row["human_review_flag"] is False
+
+
+def test_human_review_flag_off_without_human_scores(ws, rev, capsys):
+    _set_human("scene_01__prompt_v3", {"palette": None, "lighting": None, "density": None, "texture": None})
+    rev.main(["--style-min", "6"])
+    row = _row("scene_01__prompt_v3")
+    assert row["human_review_flag"] is False
+    assert row["score_gap"] is None
+    assert "[Review]" in capsys.readouterr().out

@@ -1,0 +1,80 @@
+[
+  {
+    "asset_id": "scene_02__prompt_v1__service",
+    "scene_id": "scene_02",
+    "prompt_version": "v1",
+    "filename": "fixtures/service_candidates/scene_02__prompt_v1__service.png",
+    "model": "Gemini 앱 · 4 Hydrogen 모드 (이미지 생성 기능: Nano Banana 3, 도움말 기능표 기준)",
+    "seed_or_request_id": "없음",
+    "generated_at": "2026-12-13T21:59:00+09:00",
+    "source": "Gemini 웹 화면",
+    "license": "Google 서비스 약관(GOOGLE TERMS OF SERVICE, 2026-07-30 시행, https://policies.google.com/terms) 및 생성형 AI 금지 사용 정책(2024-12-17 수정, https://policies.google.com/terms/generative-ai/use-policy). 약관상 Google은 생성물의 소유권을 주장하지 않음. 한국 무료 계정은 표시 워터마크 자동 적용, SynthID 포함 (https://support.google.com/gemini/answer/17405358). 확인일 2026-12-13",
+    "prompt_text": "장면 주제는 '안개 낀 항구'. 이 장면을 그린 게임 출시 페이지용 장면 카드 일러스트. 배경은 #D3DCE0에서 #3E525E로 이어지는 색이고, 가운데에 triangle 모양의 상징이 있다. 화면 안에 보이는 것: 돛단배, 등대. 넣지 않는 것: 실제 상표, 판독 가능한 글자.",
+    "generated_at_note": "파일 저장 시각"
+  },
+  {
+    "asset_id": "scene_02__prompt_v2__service",
+    "scene_id": "scene_02",
+    "prompt_version": "v2",
+    "filename": "fixtures/service_candidates/scene_02__prompt_v2__service.png",
+    "model": "Gemini 앱 · 4 Hydrogen 모드 (이미지 생성 기능: Nano Banana 3, 도움말 기능표 기준)",
+    "seed_or_request_id": "없음",
+    "generated_at": "2026-12-13T21:59:00+09:00",
+    "source": "Gemini 웹 화면",
+    "license": "Google 서비스 약관(GOOGLE TERMS OF SERVICE, 2026-07-30 시행, https://policies.google.com/terms) 및 생성형 AI 금지 사용 정책(2024-12-17 수정, https://policies.google.com/terms/generative-ai/use-policy). 약관상 Google은 생성물의 소유권을 주장하지 않음. 한국 무료 계정은 표시 워터마크 자동 적용, SynthID 포함 (https://support.google.com/gemini/answer/17405358). 확인일 2026-12-13",
+    "prompt_text": "장면: '안개 낀 항구'을(를) 그린 게임 출시 페이지용 장면 카드 일러스트, 정사각형 구도.\n주제: 가운데에 triangle 모양의 상징을 크게 둔다.\n필수 요소: 돛단배, 등대. 두 요소를 상징과 겹치지 않게 또렷한 윤곽선으로 강조해 한눈에 보이게 그린다.\n색: 배경은 #D3DCE0에서 #3E525E로 이어지고, 명암 대비를 높여 요소가 배경에서 분리되게 한다.\n제약: 실제 상표, 판독 가능한 글자 없음. 워터마크와 로고 없음.",
+    "generated_at_note": "파일 저장 시각"
+  },
+  {
+    "asset_id": "scene_02__prompt_v3__service",
+    "scene_id": "scene_02",
+    "prompt_version": "v3",
+    "filename": "fixtures/service_candidates/scene_02__prompt_v3__service.png",
+    "model": "Gemini 앱 · 4 Hydrogen 모드 (이미지 생성 기능: Nano Banana 3, 도움말 기능표 기준)",
+    "seed_or_request_id": "없음",
+    "generated_at": "2026-12-13T22:00:00+09:00",
+    "source": "Gemini 웹 화면",
+    "license": "Google 서비스 약관(GOOGLE TERMS OF SERVICE, 2026-07-30 시행, https://policies.google.com/terms) 및 생성형 AI 금지 사용 정책(2024-12-17 수정, https://policies.google.com/terms/generative-ai/use-policy). 약관상 Google은 생성물의 소유권을 주장하지 않음. 한국 무료 계정은 표시 워터마크 자동 적용, SynthID 포함 (https://support.google.com/gemini/answer/17405358). 확인일 2026-12-13",
+    "prompt_text": "장면: '안개 낀 항구'을(를) 그린 게임 출시 페이지용 장면 카드 일러스트, 정사각형 구도.\n주제: 가운데에 triangle 모양의 상징을 크게 둔다.\n필수 요소: 돛단배, 등대. 두 요소를 상징과 겹치지 않게 또렷한 윤곽선으로 강조해 한눈에 보이게 그린다.\n색: 배경은 #D3DCE0에서 #3E525E로 이어지고, 명암 대비를 높여 요소가 배경에서 분리되게 한다.\n조명: 왼쪽 위에서 들어오는 부드럽고 따뜻한 키라이트, 오른쪽 아래로 갈수록 어두워진다.\n재질: 무광 종이에 인쇄한 듯한 잔 질감을 화면 전체에 고르게 입힌다.\n제약: 실제 상표, 판독 가능한 글자 없음. 워터마크와 로고 없음.",
+    "generated_at_note": "파일 저장 시각"
+  },
+  {
+    "asset_id": "scene_03__prompt_v1__service",
+    "scene_id": "scene_03",
+    "prompt_version": "v1",
+    "filename": "fixtures/service_candidates/scene_03__prompt_v1__service.png",
+    "model": "Gemini 앱 · 4 Hydrogen 모드 (이미지 생성 기능: Nano Banana 3, 도움말 기능표 기준)",
+    "seed_or_request_id": "없음",
+    "generated_at": "2026-12-13T21:41:00+09:00",
+    "source": "Gemini 웹 화면",
+    "license": "Google 서비스 약관(GOOGLE TERMS OF SERVICE, 2026-07-30 시행, https://policies.google.com/terms) 및 생성형 AI 금지 사용 정책(2024-12-17 수정, https://policies.google.com/terms/generative-ai/use-policy). 약관상 Google은 생성물의 소유권을 주장하지 않음. 한국 무료 계정은 표시 워터마크 자동 적용, SynthID 포함 (https://support.google.com/gemini/answer/17405358). 확인일 2026-12-13",
+    "prompt_text": "장면 주제는 '수정 공방'. 이 장면을 그린 게임 출시 페이지용 장면 카드 일러스트. 배경은 #C7B3F5에서 #2A1B57로 이어지는 색이고, 가운데에 diamond 모양의 상징이 있다. 화면 안에 보이는 것: 작업대, 파란 수정. 넣지 않는 것: 사람 얼굴, 워터마크.",
+    "generated_at_note": "파일 저장 시각"
+  },
+  {
+    "asset_id": "scene_03__prompt_v2__service",
+    "scene_id": "scene_03",
+    "prompt_version": "v2",
+    "filename": "fixtures/service_candidates/scene_03__prompt_v2__service.png",
+    "model": "Gemini 앱 · 4 Hydrogen 모드 (이미지 생성 기능: Nano Banana 3, 도움말 기능표 기준)",
+    "seed_or_request_id": "없음",
+    "generated_at": "2026-12-13T21:40:00+09:00",
+    "source": "Gemini 웹 화면",
+    "license": "Google 서비스 약관(GOOGLE TERMS OF SERVICE, 2026-07-30 시행, https://policies.google.com/terms) 및 생성형 AI 금지 사용 정책(2024-12-17 수정, https://policies.google.com/terms/generative-ai/use-policy). 약관상 Google은 생성물의 소유권을 주장하지 않음. 한국 무료 계정은 표시 워터마크 자동 적용, SynthID 포함 (https://support.google.com/gemini/answer/17405358). 확인일 2026-12-13",
+    "prompt_text": "장면: '수정 공방'을(를) 그린 게임 출시 페이지용 장면 카드 일러스트, 정사각형 구도.\n주제: 가운데에 diamond 모양의 상징을 크게 둔다.\n필수 요소: 작업대, 파란 수정. 두 요소를 상징과 겹치지 않게 또렷한 윤곽선으로 강조해 한눈에 보이게 그린다.\n색: 배경은 #C7B3F5에서 #2A1B57로 이어지고, 명암 대비를 높여 요소가 배경에서 분리되게 한다.\n제약: 사람 얼굴, 워터마크 없음. 워터마크와 로고 없음.",
+    "generated_at_note": "파일 저장 시각"
+  },
+  {
+    "asset_id": "scene_03__prompt_v3__service",
+    "scene_id": "scene_03",
+    "prompt_version": "v3",
+    "filename": "fixtures/service_candidates/scene_03__prompt_v3__service.png",
+    "model": "Gemini 앱 · 4 Hydrogen 모드 (이미지 생성 기능: Nano Banana 3, 도움말 기능표 기준)",
+    "seed_or_request_id": "없음",
+    "generated_at": "2026-12-13T21:41:00+09:00",
+    "source": "Gemini 웹 화면",
+    "license": "Google 서비스 약관(GOOGLE TERMS OF SERVICE, 2026-07-30 시행, https://policies.google.com/terms) 및 생성형 AI 금지 사용 정책(2024-12-17 수정, https://policies.google.com/terms/generative-ai/use-policy). 약관상 Google은 생성물의 소유권을 주장하지 않음. 한국 무료 계정은 표시 워터마크 자동 적용, SynthID 포함 (https://support.google.com/gemini/answer/17405358). 확인일 2026-12-13",
+    "prompt_text": "장면: '수정 공방'을(를) 그린 게임 출시 페이지용 장면 카드 일러스트, 정사각형 구도.\n주제: 가운데에 diamond 모양의 상징을 크게 둔다.\n필수 요소: 작업대, 파란 수정. 두 요소를 상징과 겹치지 않게 또렷한 윤곽선으로 강조해 한눈에 보이게 그린다.\n색: 배경은 #C7B3F5에서 #2A1B57로 이어지고, 명암 대비를 높여 요소가 배경에서 분리되게 한다.\n조명: 왼쪽 위에서 들어오는 부드럽고 따뜻한 키라이트, 오른쪽 아래로 갈수록 어두워진다.\n재질: 무광 종이에 인쇄한 듯한 잔 질감을 화면 전체에 고르게 입힌다.\n제약: 사람 얼굴, 워터마크 없음. 워터마크와 로고 없음.",
+    "generated_at_note": "파일 저장 시각"
+  }
+]

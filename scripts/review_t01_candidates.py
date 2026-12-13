@@ -53,6 +53,9 @@ DELTA_E_LIMIT = 20.0
 # 엣지 픽셀 비율: 2점 대역, 1점 대역(바깥은 0점). 너무 비었거나 너무 복잡하면 감점
 DENSITY_BANDS = {"two": (0.010, 0.040), "one": (0.005, 0.080)}
 TIE_BREAK = ("v3", "v2", "v1")  # 동점이면 앞에 있는 버전을 고른다
+# 사람 재검토 표시: 선택은 바꾸지 않고, 코드 점수와 사람 점수가 크게 다른 후보에 표시만 단다
+HUMAN_GAP_ITEM = 2   # 한 항목의 |코드 - 사람| 이 이 값 이상이면 표시
+HUMAN_GAP_TOTAL = 3  # 비교한 항목 합계의 |코드 - 사람| 이 이 값 이상이면 표시
 
 # 아이콘·글자 검출 설정 (원본을 절반으로 줄인 이미지 기준)
 ICON_COLOR_TOLS = (72, 100, 130)  # 아이콘 색과 RGB 채널 최대 차이 허용치 (좁은 것부터)
@@ -557,6 +560,27 @@ def style_total(rec):
     return sum(int(scores[k]) for k in STYLE_ITEMS)
 
 
+def score_gap(rec):
+    """항목별 (코드 - 사람) 차이와 합계 차이. 사람 점수가 빈 항목은 빼고, 모두 비면 None."""
+    code = rec.get("style_scores") or {}
+    human = rec.get("human_style_scores") or {}
+    gap = {}
+    for k in STYLE_ITEMS:
+        if human.get(k) in (0, 1, 2) and code.get(k) in (0, 1, 2):
+            gap[k] = int(code[k]) - int(human[k])
+    if not gap:
+        return None
+    gap["total"] = sum(gap.values())
+    return gap
+
+
+def human_review_flag(gap):
+    if gap is None:
+        return False
+    items = [v for k, v in gap.items() if k != "total"]
+    return any(abs(v) >= HUMAN_GAP_ITEM for v in items) or abs(gap["total"]) >= HUMAN_GAP_TOTAL
+
+
 def judge(records, spec, style_min):
     """후보별 4개 조건을 판정하고 장면별 선택을 정한다."""
     spec_by_id = {r["asset_id"]: r for r in spec}
@@ -592,6 +616,8 @@ def judge(records, spec, style_min):
                 "decision": None,
                 "reason": "",
             })
+            rows[-1]["score_gap"] = score_gap(rec)
+            rows[-1]["human_review_flag"] = human_review_flag(rows[-1]["score_gap"])
     for scene in SCENES:
         group = [r for r in rows if r["scene_id"] == scene]
         ok = [r for r in group if all(r["conditions"].values())]
@@ -711,6 +737,7 @@ def main(argv=None):
         "tie_break": list(TIE_BREAK),
         "final_style_average": round(sum(r["style_score"] for r in selected) / len(selected), 3) if selected else None,
         "regenerate_scenes": regenerate_scenes,
+        "human_review_rule": {"item_gap": HUMAN_GAP_ITEM, "total_gap": HUMAN_GAP_TOTAL},
         "candidates": rows,
     }
     out_path = output if os.path.isabs(output) else os.path.join(args.root, output)
@@ -720,6 +747,12 @@ def main(argv=None):
     missing_human = sum(1 for rec in records if any(v is None for v in (rec.get("human_style_scores") or {}).values()))
     print("후보 %d / 규격 탈락 %d / 금지 요소 탈락 %d / 필수 요소 누락 %d / 스타일 합계 미달 %d / 최종 %d" % (
         len(rows), count("spec_pass"), count("forbidden_0"), count("required_100"), count("style_ok"), len(selected)))
+    flagged = [r["asset_id"] for r in rows if r.get("human_review_flag")]
+    if flagged:
+        print("[Review] 사람 재검토 필요 %d건 (한 항목 차이 %d 이상 또는 합계 차이 %d 이상): %s" % (
+            len(flagged), HUMAN_GAP_ITEM, HUMAN_GAP_TOTAL, ", ".join(flagged)))
+    else:
+        print("[Review] 사람 재검토 필요 후보 없음")
     if missing_human:
         print("[Warn] 사람 점수(human_style_scores)가 비어 있는 후보 %d건" % missing_human, file=sys.stderr)
     if regenerate_scenes:
