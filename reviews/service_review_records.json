@@ -117,7 +117,9 @@
       "등대"
     ],
     "required_total": 2,
-    "forbidden_found": [],
+    "forbidden_found": [
+      "실제 상표"
+    ],
     "style_scores": {
       "palette": 2,
       "lighting": 2,
