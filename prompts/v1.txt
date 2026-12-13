@@ -1,0 +1,6 @@
+장면 주제는 '{purpose[theme]}'. 이 장면을 그린 게임 출시 페이지용 장면 카드 일러스트. 배경은 {purpose[palette][0]}에서 {purpose[palette][1]}로 이어지는 색이고, 가운데에 {purpose[center_shape]} 모양의 상징이 있다. 화면 안에 보이는 것: {required_elements[0][name]}, {required_elements[1][name]}. 넣지 않는 것: {forbidden_elements[0]}, {forbidden_elements[1]}.
+[render]
+contrast=1.0
+outline_px=0
+light=none
+grain=dots

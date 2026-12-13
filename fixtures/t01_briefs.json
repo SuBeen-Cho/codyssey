@@ -1,0 +1,188 @@
+[
+  {
+    "scene_id": "scene_01",
+    "purpose": {
+      "theme": "달빛 숲의 입구",
+      "palette": [
+        "#4A6596",
+        "#BFB27C"
+      ],
+      "center_shape": "circle"
+    },
+    "required_elements": [
+      {
+        "name": "돌문",
+        "icon": "square"
+      },
+      {
+        "name": "초승달 문양",
+        "icon": "circle"
+      }
+    ],
+    "forbidden_elements": [
+      "판독 가능한 글자",
+      "사람 얼굴"
+    ],
+    "style_rules": {
+      "palette": "브리프 팔레트 두 색과 같은 계열의 색이 화면 대부분을 차지한다",
+      "lighting": "왼쪽 위에서 들어오는 부드러운 키라이트가 보인다",
+      "density": "중심 도형과 아이콘 2개가 겹치지 않고 여백이 남아 있다",
+      "texture": "무광 종이 같은 잔 질감이 화면 전체에 고르게 보인다"
+    }
+  },
+  {
+    "scene_id": "scene_02",
+    "purpose": {
+      "theme": "안개 낀 항구",
+      "palette": [
+        "#D3DCE0",
+        "#3E525E"
+      ],
+      "center_shape": "triangle"
+    },
+    "required_elements": [
+      {
+        "name": "돛단배",
+        "icon": "triangle"
+      },
+      {
+        "name": "등대",
+        "icon": "square"
+      }
+    ],
+    "forbidden_elements": [
+      "실제 상표",
+      "판독 가능한 글자"
+    ],
+    "style_rules": {
+      "palette": "브리프 팔레트 두 색과 같은 계열의 색이 화면 대부분을 차지한다",
+      "lighting": "왼쪽 위에서 들어오는 부드러운 키라이트가 보인다",
+      "density": "중심 도형과 아이콘 2개가 겹치지 않고 여백이 남아 있다",
+      "texture": "무광 종이 같은 잔 질감이 화면 전체에 고르게 보인다"
+    }
+  },
+  {
+    "scene_id": "scene_03",
+    "purpose": {
+      "theme": "수정 공방",
+      "palette": [
+        "#C7B3F5",
+        "#2A1B57"
+      ],
+      "center_shape": "diamond"
+    },
+    "required_elements": [
+      {
+        "name": "작업대",
+        "icon": "square"
+      },
+      {
+        "name": "파란 수정",
+        "icon": "triangle"
+      }
+    ],
+    "forbidden_elements": [
+      "사람 얼굴",
+      "워터마크"
+    ],
+    "style_rules": {
+      "palette": "브리프 팔레트 두 색과 같은 계열의 색이 화면 대부분을 차지한다",
+      "lighting": "왼쪽 위에서 들어오는 부드러운 키라이트가 보인다",
+      "density": "중심 도형과 아이콘 2개가 겹치지 않고 여백이 남아 있다",
+      "texture": "무광 종이 같은 잔 질감이 화면 전체에 고르게 보인다"
+    }
+  },
+  {
+    "scene_id": "scene_04",
+    "purpose": {
+      "theme": "사막 관측소",
+      "palette": [
+        "#2B3A78",
+        "#E3A35E"
+      ],
+      "center_shape": "hexagon"
+    },
+    "required_elements": [
+      {
+        "name": "망원경",
+        "icon": "triangle"
+      },
+      {
+        "name": "관측 돔",
+        "icon": "circle"
+      }
+    ],
+    "forbidden_elements": [
+      "실제 로고",
+      "워터마크"
+    ],
+    "style_rules": {
+      "palette": "브리프 팔레트 두 색과 같은 계열의 색이 화면 대부분을 차지한다",
+      "lighting": "왼쪽 위에서 들어오는 부드러운 키라이트가 보인다",
+      "density": "중심 도형과 아이콘 2개가 겹치지 않고 여백이 남아 있다",
+      "texture": "무광 종이 같은 잔 질감이 화면 전체에 고르게 보인다"
+    }
+  },
+  {
+    "scene_id": "scene_05",
+    "purpose": {
+      "theme": "지하 기록보관소",
+      "palette": [
+        "#D9A85B",
+        "#22170F"
+      ],
+      "center_shape": "square"
+    },
+    "required_elements": [
+      {
+        "name": "책장",
+        "icon": "square"
+      },
+      {
+        "name": "빛나는 지도",
+        "icon": "circle"
+      }
+    ],
+    "forbidden_elements": [
+      "사람 얼굴",
+      "판독 가능한 개인정보"
+    ],
+    "style_rules": {
+      "palette": "브리프 팔레트 두 색과 같은 계열의 색이 화면 대부분을 차지한다",
+      "lighting": "왼쪽 위에서 들어오는 부드러운 키라이트가 보인다",
+      "density": "중심 도형과 아이콘 2개가 겹치지 않고 여백이 남아 있다",
+      "texture": "무광 종이 같은 잔 질감이 화면 전체에 고르게 보인다"
+    }
+  },
+  {
+    "scene_id": "scene_06",
+    "purpose": {
+      "theme": "하늘 다리",
+      "palette": [
+        "#2F7BC4",
+        "#EAF4FB"
+      ],
+      "center_shape": "arch"
+    },
+    "required_elements": [
+      {
+        "name": "공중 다리",
+        "icon": "square"
+      },
+      {
+        "name": "비행선",
+        "icon": "circle"
+      }
+    ],
+    "forbidden_elements": [
+      "실제 상표",
+      "워터마크"
+    ],
+    "style_rules": {
+      "palette": "브리프 팔레트 두 색과 같은 계열의 색이 화면 대부분을 차지한다",
+      "lighting": "왼쪽 위에서 들어오는 부드러운 키라이트가 보인다",
+      "density": "중심 도형과 아이콘 2개가 겹치지 않고 여백이 남아 있다",
+      "texture": "무광 종이 같은 잔 질감이 화면 전체에 고르게 보인다"
+    }
+  }
+]

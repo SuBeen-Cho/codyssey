@@ -1,0 +1,10 @@
+장면: '{purpose[theme]}'을(를) 그린 게임 출시 페이지용 장면 카드 일러스트, 정사각형 구도.
+주제: 가운데에 {purpose[center_shape]} 모양의 상징을 크게 둔다.
+필수 요소: {required_elements[0][name]}, {required_elements[1][name]}. 두 요소를 상징과 겹치지 않게 또렷한 윤곽선으로 강조해 한눈에 보이게 그린다.
+색: 배경은 {purpose[palette][0]}에서 {purpose[palette][1]}로 이어지고, 명암 대비를 높여 요소가 배경에서 분리되게 한다.
+제약: {forbidden_elements[0]}, {forbidden_elements[1]} 없음. 워터마크와 로고 없음.
+[render]
+contrast=1.2
+outline_px=4
+light=none
+grain=dots
